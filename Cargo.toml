@@ -20,7 +20,7 @@ thiserror = "2.0"
 unic-langid = { version = "0.9", features = ["macros"] }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-walkdir = "2.5"
+walkdir = "3.1"
 
 [dev-dependencies]
 dioxus = { version = "0.7", features = ["desktop"] }
